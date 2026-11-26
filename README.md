@@ -54,8 +54,9 @@ The expected value for v1.3.1 is:
 ab941bca3538bdf23035b040222adf759a686a099356a309218671a6a4f4cd8f
 ```
 
-The same value is listed on the [download page](https://beyondthedevices.com/download)
-and in [`checksums/SHA256SUMS.txt`](checksums/SHA256SUMS.txt).
+The same value is shown next to the DMG on the
+[GitHub release page](https://github.com/VatsalDC/beyond-the-devices-public/releases/tag/v1.3.0)
+and on the [download page](https://beyondthedevices.com/download).
 
 > **First-launch note (macOS).** The current build is signed with an Apple
 > Development certificate and is not notarized, so macOS blocks the first
