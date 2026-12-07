@@ -44,6 +44,32 @@ SHA-256: `ab941bca3538bdf23035b040222adf759a686a099356a309218671a6a4f4cd8f`
 
 [1.3.1]: https://github.com/VatsalDC/beyond-the-devices-public/releases/tag/v1.3.1
 
+## [2.0.0] - 2026-12-08
+
+macOS artifact: `BeyondTheDevices-2.0.0.dmg`
+SHA-256: `94d88f7d202ebc51d5145bdb49bece01ab16c6287f7c68bdb39cb65a7bece963`
+
+### Added
+
+- **Find My Device, both ways** — ring your phone from the Mac or your Mac
+  from the phone. Rings even when silenced, auto-stops after 30 seconds,
+  and the Stop action stays reachable without the link.
+- **One-tap sign-in codes** — mirrored notifications carrying a verification
+  code gain a Copy code action on the Mac.
+- **Richer notifications** — 96x96 app icons ride along with mirrored
+  notifications, and swiping one away on the Mac clears it on the phone.
+- **Battery alerts** — each side warns once per discharge cycle when the
+  peer drops to 15% while unplugged.
+- **Clipboard search and pins** — filter the Mac history live; pins float to
+  the top and survive the 40-item cap.
+
+### Changed
+
+- **Steadier reconnects** — a manual Mac address fallback for VPN-blocked
+  networks, and duplicate-safe retries on every side-effecting action.
+- **Correct launch pricing** — the Premium Pass shows and charges Play's
+  live offer price, including the launch-week discount.
+
 ## [1.3.0] - 2026-11-22
 
 macOS artifact: `BeyondTheDevices-1.3.0.dmg`
