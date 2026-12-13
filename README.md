@@ -19,7 +19,7 @@ telemetry.
 
 ## Download
 
-- **macOS app (v1.3.1):** <https://beyondthedevices.com/download> or the
+- **macOS app (v2.0.2):** <https://beyondthedevices.com/download> or the
   [latest GitHub release](https://github.com/VatsalDC/beyond-the-devices-public/releases/latest).
 - **Android app:** Google Play (`com.beyondthedevices.app`). The app is in
   closed testing until production access is granted; the download page shows
@@ -33,29 +33,29 @@ file you received is the file we published.
 macOS (built-in):
 
 ```sh
-shasum -a 256 ~/Downloads/BeyondTheDevices-1.3.1.dmg
+shasum -a 256 ~/Downloads/BeyondTheDevices-2.0.2.dmg
 ```
 
 Linux:
 
 ```sh
-sha256sum ~/Downloads/BeyondTheDevices-1.3.1.dmg
+sha256sum ~/Downloads/BeyondTheDevices-2.0.2.dmg
 ```
 
 Windows (PowerShell):
 
 ```powershell
-Get-FileHash .\Downloads\BeyondTheDevices-1.3.1.dmg -Algorithm SHA256
+Get-FileHash .\Downloads\BeyondTheDevices-2.0.2.dmg -Algorithm SHA256
 ```
 
-The expected value for v1.3.1 is:
+The expected value for v2.0.2 is:
 
 ```
-ab941bca3538bdf23035b040222adf759a686a099356a309218671a6a4f4cd8f
+057672178841bf6eb7615351b14864f53874ffb202d951edbe8b801b5539be0e
 ```
 
 The same value is shown next to the DMG on the
-[GitHub release page](https://github.com/VatsalDC/beyond-the-devices-public/releases/tag/v1.3.0)
+[GitHub release page](https://github.com/VatsalDC/beyond-the-devices-public/releases/tag/v2.0.2)
 and on the [download page](https://beyondthedevices.com/download).
 
 > **First-launch note (macOS).** The current build is signed with an Apple

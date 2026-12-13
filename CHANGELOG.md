@@ -7,6 +7,31 @@ alongside it and keeps its own Play Store version codes.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.2] - 2026-12-14
+
+macOS artifact: `BeyondTheDevices-2.0.2.dmg`
+SHA-256: `057672178841bf6eb7615351b14864f53874ffb202d951edbe8b801b5539be0e`
+
+### Fixed
+
+- **Hotspots.** The Mac and phone no longer need to be on the normal home
+  Wi-Fi. The link works over a phone hotspot, a hotspot shared by another
+  device, and Wi-Fi networks without validated internet, instead of waiting
+  for a network it would never see.
+- **Reconnecting after a network change.** The Mac advertises over Bonjour
+  again, so moving between networks no longer strands the phone on a stale
+  address. The pairing survives; no re-pair is needed.
+- **Launch.** The mark now spins on the Android 12+ system splash while the app
+  assembles, then zooms into the app, instead of holding a slow multi-second
+  intro. The pre-12 intro was cut to under half a second.
+
+### Changed
+
+- **App Casting is on hold.** It is no longer advertised or offered in this
+  build while the remaining work is finished. Existing features are unaffected.
+
+[2.0.2]: https://github.com/VatsalDC/beyond-the-devices-public/releases/tag/v2.0.2
+
 ## [1.3.1] - 2026-11-27
 
 macOS artifact: `BeyondTheDevices-1.3.1.dmg`
