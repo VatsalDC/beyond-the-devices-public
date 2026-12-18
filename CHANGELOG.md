@@ -29,6 +29,8 @@ SHA-256: `057672178841bf6eb7615351b14864f53874ffb202d951edbe8b801b5539be0e`
 
 - **App Casting is on hold.** It is no longer advertised or offered in this
   build while the remaining work is finished. Existing features are unaffected.
+- **Launch offer extended.** The Android Premium Pass launch discount is 50%
+  off — US$2.49 instead of US$4.99 — until 24 December 2026 at 00:00 UTC.
 
 [2.0.2]: https://github.com/VatsalDC/beyond-the-devices-public/releases/tag/v2.0.2
 
@@ -93,7 +95,7 @@ SHA-256: `94d88f7d202ebc51d5145bdb49bece01ab16c6287f7c68bdb39cb65a7bece963`
 - **Steadier reconnects** — a manual Mac address fallback for VPN-blocked
   networks, and duplicate-safe retries on every side-effecting action.
 - **Correct launch pricing** — the Premium Pass shows and charges Play's
-  live offer price, including the launch-week discount.
+  live offer price, including the launch offer discount.
 
 ## [1.3.0] - 2026-11-22
 

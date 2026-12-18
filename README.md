@@ -65,6 +65,20 @@ and on the [download page](https://beyondthedevices.com/download).
 > through the app's built-in Sparkle updater are EdDSA-signed and verified
 > before they are installed.
 
+## Pricing
+
+- **Mac app:** free, including updates.
+- **Android app:** free to install. Clipboard sync, notifications with reply,
+  links, media controls, sending a single file and background mode are free
+  forever, with no subscription.
+- **Premium Pass:** one-time US$4.99 in-app purchase on Android, unlocking
+  two-way volume, the Files and Photos browsers, and widgets after their 7-day
+  trial.
+
+**Launch offer:** 50% off the Premium Pass — US$2.49 instead of US$4.99 —
+until 24 December 2026 at 00:00 UTC. The current price is always the one shown
+on Google Play and at <https://beyondthedevices.com/download>.
+
 ## Security
 
 - Traffic stays on your local network. There is no relay server, no account
