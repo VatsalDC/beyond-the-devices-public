@@ -7,6 +7,24 @@ alongside it and keeps its own Play Store version codes.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.3] - 2027-01-01
+
+macOS artifact: `BeyondTheDevices-2.0.3.dmg`
+SHA-256: `b49415034ba0bb5811de460ad4ed7b597d212c2afcbe59346db6c5cb3b9159f9`
+
+### Added
+
+- **Redesigned Overview dashboard.** The hero card now pairs device status with
+  link health and feature controls, with larger live status tiles and a clear
+  local-link footer. Quick actions use quieter tiles, and empty states across
+  Clipboard, Now Playing, Activity and Unread are consistent and actionable.
+- **Richer live cards.** Populated notifications and activity use two-column
+  layouts on wide cards, and clipboard rows show direction and pin states.
+- **Sidebar on Overview.** The left rail now stays visible on every pane,
+  including Overview.
+
+[2.0.3]: https://github.com/VatsalDC/beyond-the-devices-public/releases/tag/v2.0.3
+
 ## [2.0.2] - 2026-12-14
 
 macOS artifact: `BeyondTheDevices-2.0.2.dmg`
