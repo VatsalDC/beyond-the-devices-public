@@ -7,6 +7,18 @@ alongside it and keeps its own Play Store version codes.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.4] - 2027-01-02
+
+macOS artifact: `BeyondTheDevices-2.0.4.dmg`
+SHA-256: `642dc4780d933d28f62dbdf8d6a72e9e84d8e3dd1c289f2a729fa14736afed58`
+
+### Changed
+
+- **A new home online.** Updates, downloads and links now live at
+  btd.madebyvc.com. This release moves the built-in updater there directly —
+  after installing, future updates come straight from the new address.
+- No functional changes in this release.
+
 ## [2.0.3] - 2027-01-01
 
 macOS artifact: `BeyondTheDevices-2.0.3.dmg`

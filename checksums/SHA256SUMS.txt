@@ -11,6 +11,7 @@ shasum -a 256 ~/Downloads/BeyondTheDevices-1.3.1.dmg
 ```
 
 ```
+642dc4780d933d28f62dbdf8d6a72e9e84d8e3dd1c289f2a729fa14736afed58  BeyondTheDevices-2.0.4.dmg
 b49415034ba0bb5811de460ad4ed7b597d212c2afcbe59346db6c5cb3b9159f9  BeyondTheDevices-2.0.3.dmg
 057672178841bf6eb7615351b14864f53874ffb202d951edbe8b801b5539be0e  BeyondTheDevices-2.0.2.dmg
 94d88f7d202ebc51d5145bdb49bece01ab16c6287f7c68bdb39cb65a7bece963  BeyondTheDevices-2.0.0.dmg
