@@ -15,7 +15,7 @@ prompts to install the latest release automatically.
 If you believe you have found a security issue in Beyond the Devices, please
 report it privately instead of opening a public issue:
 
-**Email: <support@beyondthedevices.com>** — start the subject with
+**Email: <support@madebyvc.com>** — start the subject with
 `[SECURITY]`.
 
 Please include:
@@ -71,13 +71,13 @@ them:
   memory-only on both sides.
 
 The only traffic that leaves the local network is the Mac's Sparkle update
-check (a static feed on beyondthedevices.com; EdDSA-signed updates) and
+check (a static feed on btd.madebyvc.com; EdDSA-signed updates) and
 Android's normal Google Play traffic. The QR scanner uses Google ML Kit's
 bundled, on-device scanner, which sends limited diagnostics to Google (see the
-[privacy policy](https://beyondthedevices.com/privacy)).
+[privacy policy](https://btd.madebyvc.com/privacy)).
 
 The full technical deep-dive is at
-<https://beyondthedevices.com/security>.
+<https://btd.madebyvc.com/security>.
 
 ## Known limitations (current release)
 

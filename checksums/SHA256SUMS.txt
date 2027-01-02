@@ -1,7 +1,7 @@
 # SHA-256 checksums
 
 One line per published macOS disk image, newest first. The same digests appear
-on the [download page](https://beyondthedevices.com/download) and on each GitHub
+on the [download page](https://btd.madebyvc.com/download) and on each GitHub
 release.
 
 Verify a download:

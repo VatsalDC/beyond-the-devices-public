@@ -19,7 +19,7 @@ telemetry.
 
 ## Download
 
-- **macOS app (v2.0.3):** <https://beyondthedevices.com/download> or the
+- **macOS app (v2.0.3):** <https://btd.madebyvc.com/download> or the
   [latest GitHub release](https://github.com/VatsalDC/beyond-the-devices-public/releases/latest).
 - **Android app:** Google Play (`com.beyondthedevices.app`). The app is in
   closed testing until production access is granted; the download page shows
@@ -56,7 +56,7 @@ b49415034ba0bb5811de460ad4ed7b597d212c2afcbe59346db6c5cb3b9159f9
 
 The same value is shown next to the DMG on the
 [GitHub release page](https://github.com/VatsalDC/beyond-the-devices-public/releases/tag/v2.0.3)
-and on the [download page](https://beyondthedevices.com/download).
+and on the [download page](https://btd.madebyvc.com/download).
 
 > **First-launch note (macOS).** The current build is signed with an Apple
 > Development certificate and is not notarized, so macOS blocks the first
@@ -77,7 +77,7 @@ and on the [download page](https://beyondthedevices.com/download).
 
 **Launch offer:** 50% off the Premium Pass — US$2.49 instead of US$4.99 —
 until 24 December 2026 at 00:00 UTC. The current price is always the one shown
-on Google Play and at <https://beyondthedevices.com/download>.
+on Google Play and at <https://btd.madebyvc.com/download>.
 
 ## Security
 
@@ -90,7 +90,7 @@ on Google Play and at <https://beyondthedevices.com/download>.
   on the Mac.
 
 Read [`SECURITY.md`](SECURITY.md) to report a vulnerability, and
-<https://beyondthedevices.com/security> for the full technical deep-dive.
+<https://btd.madebyvc.com/security> for the full technical deep-dive.
 
 ## Feedback
 
@@ -100,13 +100,13 @@ Read [`SECURITY.md`](SECURITY.md) to report a vulnerability, and
 - **Feature request:** [Open an issue](https://github.com/VatsalDC/beyond-the-devices-public/issues/new/choose)
   using the feature template.
 - **Questions:** [Discussions](https://github.com/VatsalDC/beyond-the-devices-public/discussions).
-- **Anything else:** <support@beyondthedevices.com>
+- **Anything else:** <support@madebyvc.com>
 
 ## Privacy
 
 No account, no sign-up, and no profile to build. Clipboard text, notifications,
 media state and files move only between your paired devices. See
-<https://beyondthedevices.com/privacy>.
+<https://btd.madebyvc.com/privacy>.
 
 ## Release history
 
